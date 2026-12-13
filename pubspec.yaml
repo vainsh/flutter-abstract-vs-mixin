@@ -1,0 +1,7 @@
+name: flutter_abstract_vs_mixin
+description: Simple, beginner-friendly Dart & Flutter examples for Abstract Class vs Mixin.
+version: 1.0.0
+publish_to: 'none'
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
